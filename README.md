@@ -69,13 +69,13 @@ Open the local URL printed by Vite in your browser.
 
 The backend mounts these route groups under `/api`:
 
-| Prefix | Purpose |
-| --- | --- |
-| `/auth` | Registration, login, and session profile |
-| `/companies` | Recruiter company registration and company management |
-| `/jobs` | Browse and manage job listings |
-| `/candidates` | Candidate profile and resume management |
-| `/applications` | Apply for jobs and manage application workflows |
+| Prefix          | Purpose                                               |
+| --------------- | ----------------------------------------------------- |
+| `/auth`         | Registration, login, and session profile              |
+| `/companies`    | Recruiter company registration and company management |
+| `/jobs`         | Browse and manage job listings                        |
+| `/candidates`   | Candidate profile and resume management               |
+| `/applications` | Apply for jobs and manage application workflows       |
 
 ## Useful frontend commands
 
@@ -112,3 +112,8 @@ frontend/
 - Keep `Backend/.env` out of version control and use a unique secret for deployments.
 - Resume uploads are stored by the backend in `Backend/uploads/resumes/`.
 - The frontend expects the API URL to include the `/api` suffix.
+
+## Live Demo
+
+Frontend: https://hiresphere-chi.vercel.app
+Backend: https://hiresphere-api-ywy1.onrender.com
